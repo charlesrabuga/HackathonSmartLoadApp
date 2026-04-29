@@ -1,0 +1,9 @@
+employee_id,full_name,email,department,position,max_units,expertise,available_days,time_start,time_end
+GRC-001,Dr. Maria Santos,msantos@grc.edu.ph,Computer Studies,Professor,21,Computer Science|Information Technology,Monday|Tuesday|Wednesday|Thursday|Friday,07:00,20:00
+GRC-002,Prof. Jose Dela Cruz,jdelacruz@grc.edu.ph,Mathematics,Associate Professor,21,Mathematics|Computer Science,Monday|Tuesday|Wednesday|Thursday|Friday,07:00,20:00
+GRC-003,Ms. Anna Reyes,areyes@grc.edu.ph,English Department,Instructor,21,English,Monday|Tuesday|Wednesday|Thursday|Friday,07:00,20:00
+GRC-004,Mr. Ramon Villanueva,rvillanueva@grc.edu.ph,Computer Studies,Instructor,21,Computer Science|Information Technology,Monday|Tuesday|Wednesday|Thursday|Friday|Saturday,07:00,20:00
+GRC-005,Dr. Liza Aquino,laquino@grc.edu.ph,Natural Sciences,Professor,18,Biology|Chemistry|Physics,Monday|Tuesday|Wednesday|Thursday|Friday,07:00,20:00
+GRC-006,Prof. Carlos Mendoza,cmendoza@grc.edu.ph,Business Administration,Associate Professor,21,Business Administration|Accountancy,Monday|Tuesday|Wednesday|Thursday|Friday,07:00,20:00
+GRC-007,Ms. Grace Bautista,gbautista@grc.edu.ph,Computer Studies,Instructor,21,Computer Science|Mathematics,Monday|Tuesday|Wednesday|Thursday|Friday,07:00,20:00
+GRC-008,Mr. Eduardo Torres,etorres@grc.edu.ph,General Education,Instructor,21,English|Filipino|Social Science,Monday|Tuesday|Wednesday|Thursday|Friday|Saturday,07:00,20:00

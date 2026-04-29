@@ -1,0 +1,21 @@
+subject_code,subject_name,units,subject_area,year_level,semester,section,days,time_start,time_end,room,prerequisites
+CS101,Introduction to Computing,3,Computer Science,1st Year,1st Semester,CS1A,MWF,08:00,09:00,Room 101,None
+CS101,Introduction to Computing,3,Computer Science,1st Year,1st Semester,CS1B,TTh,09:00,10:30,Room 102,None
+CS102,Computer Programming 1,3,Computer Science,1st Year,1st Semester,CS1A,MWF,09:00,10:00,Lab 201,None
+CS102,Computer Programming 1,3,Computer Science,1st Year,1st Semester,CS1B,TTh,10:30,12:00,Lab 201,None
+CS201,Data Structures and Algorithms,3,Computer Science,2nd Year,1st Semester,CS2A,MWF,10:00,11:00,Room 103,CS102
+CS202,Object-Oriented Programming,3,Computer Science,2nd Year,1st Semester,CS2A,TTh,13:00,14:30,Lab 202,CS102
+IT101,Information Technology Fundamentals,3,Information Technology,1st Year,1st Semester,IT1A,TTh,07:00,08:30,Room 104,None
+IT101,Information Technology Fundamentals,3,Information Technology,1st Year,1st Semester,IT1B,MWF,14:00,15:00,Room 105,None
+IT201,Network Administration,3,Information Technology,2nd Year,1st Semester,IT2A,MWF,15:00,16:00,Lab 202,IT101
+MATH101,College Algebra,3,Mathematics,1st Year,1st Semester,BSCS1A,MWF,07:00,08:00,Room 201,None
+MATH101,College Algebra,3,Mathematics,1st Year,1st Semester,BSCS1B,TTh,07:00,08:30,Room 202,None
+MATH102,Plane and Solid Geometry,3,Mathematics,1st Year,1st Semester,BSCS1A,TTh,14:30,16:00,Room 203,None
+MATH201,Calculus 1,3,Mathematics,2nd Year,1st Semester,BSCS2A,MWF,13:00,14:00,Room 204,MATH101
+ENG101,Purposive Communication,3,English,1st Year,1st Semester,CED1A,MWF,11:00,12:00,Room 301,None
+ENG101,Purposive Communication,3,English,1st Year,1st Semester,CED1B,TTh,11:00,12:30,Room 302,None
+SCI101,Natural Science 1,3,Biology,1st Year,1st Semester,BS1A,MWF,14:00,15:00,SciLab 1,None
+SCI102,Chemistry for Engineers,3,Chemistry,1st Year,1st Semester,BS1A,TTh,15:00,16:30,SciLab 2,None
+BA101,Principles of Management,3,Business Administration,1st Year,1st Semester,BSBA1A,MWF,08:00,09:00,Room 401,None
+BA101,Principles of Management,3,Business Administration,1st Year,1st Semester,BSBA1B,TTh,08:00,09:30,Room 402,None
+BA102,Business Communication,3,Business Administration,1st Year,1st Semester,BSBA1A,MWF,09:00,10:00,Room 403,None
